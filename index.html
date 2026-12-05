@@ -2,55 +2,46 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5efe5">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#aeb39a">
   <title>دعوة زفاف حسن ومينا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
-    :root{--ink:#46382c;--gold:#a77b43;--gold-light:#d4bd91;--sage:#667363}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#fffdf9 0%,#f4ecdf 68%,#e8ddcb 100%);color:var(--ink);font-family:Cairo,sans-serif;display:grid;place-items:center;padding:26px 14px;overflow-x:hidden}
-    .card{width:min(100%,560px);position:relative;text-align:center;padding:0;border:1px solid var(--gold-light);box-shadow:0 24px 70px #64503955;border-radius:4px;overflow:hidden;background:#eee3d2}
-    .photo-background{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;z-index:0}
-    .photo-background img{width:100%;height:100%;min-height:100%;object-fit:cover;opacity:.44;filter:saturate(.72)}
-    .photo-background:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,248,241,.60),rgba(251,248,241,.79) 45%,rgba(251,248,241,.67));}
-    .content{position:relative;z-index:1;padding:44px 34px 34px;background:linear-gradient(145deg,rgba(255,253,248,.58),rgba(250,246,236,.62));}
-    .card:before,.card:after{content:'❧';position:absolute;z-index:2;color:#8e805744;font-size:110px;line-height:1;font-family:serif;pointer-events:none}.card:before{top:-12px;right:-12px;transform:rotate(-30deg)}.card:after{bottom:-28px;left:-10px;transform:rotate(150deg)}
-    .ornament{color:var(--gold);font-size:20px;letter-spacing:9px;margin:0 0 16px}.eyebrow{font-size:14px;color:#756653;margin:0 0 8px}.host{font-family:Amiri,serif;font-size:23px;line-height:1.75;margin:0 auto 15px}.host span{display:block;font-size:19px;color:#76634d}.intro{font-family:Amiri,serif;font-size:22px;margin:14px 0 2px;color:#75634d}.names{font-family:Amiri,serif;font-size:56px;line-height:1.3;color:#8f693c;margin:0}.names .and{font-size:24px;color:#a79a80;display:inline-block;margin:0 10px;vertical-align:middle}.sub{color:#7c705f;font-size:14px;margin:3px 0 18px}
-    .divider{display:flex;align-items:center;gap:14px;max-width:330px;margin:20px auto;color:var(--gold)}.divider:before,.divider:after{content:'';height:1px;flex:1;background:var(--gold-light)}
-    .date{font-family:Amiri,serif;font-size:28px;color:#514536;margin:8px 0 3px}.day{color:var(--sage);font-weight:600;margin:0 0 14px}.details{font-size:15px;line-height:2;color:#65594a}.venue{font-family:Amiri,serif;font-size:24px;color:#8f693c;margin:0}.venue-note{font-size:14px;color:#756a5b;margin:0 0 20px}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0 22px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 19px;text-decoration:none;color:#fff;background:#88714f;border:1px solid #a48a62;border-radius:30px;font:600 14px Cairo,sans-serif;cursor:pointer}.btn.secondary{background:rgba(255,250,240,.72);color:#705b3d}.note{display:inline-block;background:rgba(243,237,225,.85);border:1px solid #dfcfb1;padding:11px 18px;margin:4px auto 15px;font-size:14px;color:#6b5945}.closing{font-family:Amiri,serif;font-size:20px;color:#73634e;margin:13px 0 0}.music{position:fixed;bottom:15px;left:15px;z-index:5;border:1px solid #c7b38f;background:#fffaf0;color:#68543a;padding:10px 15px;border-radius:28px;font:600 13px Cairo,sans-serif;box-shadow:0 5px 20px #0002;cursor:pointer}
-    @media(max-width:430px){.content{padding:38px 23px 30px}.host{font-size:21px}.names{font-size:47px}.date{font-size:25px}.music{bottom:10px;left:10px}}
+    :root{--sage:#aeb39a;--sage-dark:#626b57;--pink:#f1cbc5;--cream:#fff9ef;--ink:#463c38;--gold:#b69569}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y mandatory}body{margin:0;background:var(--sage);color:var(--ink);font-family:'Cairo',sans-serif;overflow-x:hidden}
+    .page{position:relative;min-height:100svh;height:100svh;overflow:hidden;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px 20px;background-size:cover;background-position:center}
+    .page:before{content:'';position:absolute;inset:0;background:linear-gradient(145deg,rgba(174,179,154,.35),rgba(67,74,60,.32));z-index:0}
+    .page1{background-image:url('https://i.pinimg.com/736x/59/bc/dc/59bcdc051d46d106fcbda8f3a4fd479d.jpg')}.page2{background-image:url('https://i.pinimg.com/564x/e2/b3/0b/e2b30b54a72464fc4039e5bda170f63a.jpg')}.page3{background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjaGPJA1vRzaiAdk9TPP-Q93gE2wEcIurPG0xMmded4Q&s=10')}.page4{background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBT0PNqCeqGugupij7FJZb2eKfO15oIF7CWOzxwu5MXQ&s=10')}.page5{background-image:url('https://i.pinimg.com/736x/59/bc/dc/59bcdc051d46d106fcbda8f3a4fd479d.jpg')}
+    .panel{position:relative;z-index:1;width:min(92vw,520px);padding:36px 26px;background:rgba(255,249,239,.86);border:1px solid rgba(255,255,255,.82);outline:1px solid rgba(182,149,105,.65);outline-offset:-10px;box-shadow:0 16px 55px #27302645;border-radius:4px;backdrop-filter:blur(3px)}
+    .flower{font-size:30px;color:var(--sage-dark);margin:0 0 12px}.bism{font-family:'Amiri',serif;font-size:23px;margin:0 0 20px}.verse{font-family:'Aref Ruqaa',serif;font-size:clamp(23px,6vw,32px);line-height:1.9;margin:0;color:#5d6452}.eyebrow{font-family:'Amiri',serif;font-size:24px;color:#77745f;margin:6px 0}.names{font-family:'Aref Ruqaa',serif;color:#9a6f61;font-size:clamp(45px,12vw,66px);line-height:1.5;margin:0}.host{font-family:'Amiri',serif;font-size:23px;line-height:1.9;margin:8px 0;color:#514941}.date{font-family:'Amiri',serif;font-size:30px;color:#87664e;margin:12px 0}.detail{font-size:17px;line-height:2;margin:5px 0}.venue{font-family:'Aref Ruqaa',serif;font-size:32px;color:#66705b;margin:10px 0 0}.small{font-size:15px;color:#6e665d;margin:0}.rule{width:70%;height:1px;background:var(--gold);margin:20px auto;position:relative}.rule:after{content:'❧';position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff9ef;padding:0 10px;color:var(--gold);font-size:21px}
+    .cover{position:fixed;inset:0;z-index:10;background:linear-gradient(140deg,#aeb39a,#78816c);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .9s,visibility .9s}.cover.open{opacity:0;visibility:hidden;pointer-events:none}.cover-card{color:var(--cream);max-width:440px}.cover .flower{color:#f1cbc5;font-size:54px}.cover h1{font-family:'Aref Ruqaa',serif;font-size:clamp(36px,10vw,54px);margin:0 0 10px}.cover p{font-family:'Amiri',serif;font-size:24px;margin:0 0 25px}.open-button{border:1px solid #fff9ef;background:#fff9ef;color:#59614f;padding:12px 25px;border-radius:30px;font:600 16px Cairo,sans-serif;cursor:pointer;box-shadow:0 6px 22px #0002}.scroll-hint{position:absolute;z-index:2;bottom:22px;color:white;font-size:14px;text-shadow:0 2px 6px #000;animation:pulse 1.8s infinite}.scroll-hint i{display:block;margin-top:6px}.music{position:fixed;z-index:8;bottom:16px;left:16px;width:48px;height:48px;border:1px solid #fff;background:#fff9ef;color:#59614f;border-radius:50%;font-size:18px;box-shadow:0 4px 18px #0003;cursor:pointer}.map{display:inline-block;text-decoration:none;background:#68725e;color:white;border-radius:26px;padding:10px 22px;margin-top:15px;font-size:15px}.closing{font-family:'Amiri',serif;font-size:24px;line-height:1.9;color:#71604f}.hint{font-size:13px;color:#766d60;margin-top:17px}
+    @keyframes pulse{0%,100%{opacity:.65;transform:translateY(0)}50%{opacity:1;transform:translateY(-5px)}}
+    @media(max-height:700px){.panel{padding:26px 20px}.bism{margin-bottom:10px}.rule{margin:12px auto}.names{font-size:48px}.host{font-size:20px}.date{font-size:26px}}
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="photo-background" aria-hidden="true">
-      <img src="https://i.pinimg.com/736x/59/bc/dc/59bcdc051d46d106fcbda8f3a4fd479d.jpg" alt="" loading="eager">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjaGPJA1vRzaiAdk9TPP-Q93gE2wEcIurPG0xMmded4Q&s=10" alt="" loading="eager">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBT0PNqCeqGugupij7FJZb2eKfO15oIF7CWOzxwu5MXQ&s=10" alt="" loading="eager">
-      <img src="https://i.pinimg.com/564x/e2/b3/0b/e2b30b54a72464fc4039e5bda170f63a.jpg" alt="" loading="eager">
-    </div>
-    <div class="content">
-      <div class="ornament" aria-hidden="true">✦ ❧ ✦</div>
-      <p class="eyebrow">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</p>
-      <p class="host">يتشرف السيد<br>عامر محمد مزهر الخفاجي<br><span>بدعوتكم لحضور حفل زفاف</span></p>
-      <p class="intro">على بركة الله</p>
-      <h1 class="names">حسن <span class="and">و</span> مينا</h1>
-      <p class="sub">وبحضوركم تكتمل فرحتنا</p>
-      <div class="divider" aria-hidden="true">❦</div>
-      <p class="date">الجمعة · ١١ / ١٢ / ٢٠٢٦</p>
-      <p class="day">من الساعة الرابعة عصراً وحتى التاسعة ليلاً</p>
-      <p class="details">يسرّنا مشاركتكم أجمل لحظات الفرح</p>
-      <p class="venue">قاعة حور</p>
-      <p class="venue-note">قرب ثانوية الفردوس للبنات</p>
-      <div class="buttons">
-        <a class="btn" href="https://maps.google.com/?q=33.294598,44.290226" target="_blank" rel="noopener">⌖ موقع القاعة</a>
-        <a class="btn secondary" href="https://open.anghami.com/gns22UZ7C8b" target="_blank" rel="noopener">♫ الأغنية</a>
-      </div>
-      <div class="note">منعاً للإحراج، يُمنع اصطحاب الأطفال والتصوير</div>
-      <p class="closing">حضوركم يزيد أفراحنا بهجةً وسروراً</p>
-      <div class="ornament" aria-hidden="true" style="margin:20px 0 0">✦ ❧ ✦</div>
-    </div>
+  <div class="cover" id="cover" role="button" tabindex="0" aria-label="اضغط لفتح الدعوة">
+    <div class="cover-card"><div class="flower">❀</div><p>بكل حب وفرح</p><h1>دعوة زفاف</h1><p>حسن &amp; مينا</p><button class="open-button" id="openInvite">اضغط لفتح الدعوة <i class="fa-solid fa-heart"></i></button></div>
+  </div>
+  <main>
+    <section class="page page1"><div class="panel"><div class="flower">✿</div><p class="bism">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</p><p class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا ﴾</p><p class="hint">مرّر للأسفل لتفاصيل الدعوة</p></div><div class="scroll-hint">مرر للأسفل<i class="fa-solid fa-chevron-down"></i></div></section>
+    <section class="page page2"><div class="panel"><div class="flower">❦</div><p class="eyebrow">بكل مشاعر الفرح والامتنان</p><p class="host">يتشرف السيد<br><strong>عامر محمد مزهر الخفاجي</strong><br>بدعوتكم لمشاركة فرحة زفاف</p><div class="rule"></div><h1 class="names">حسن <span style="font-size:.55em">و</span> مينا</h1><p class="detail">بداية فصل جديد من حكاية العمر</p></div></section>
+    <section class="page page3"><div class="panel"><div class="flower">✿</div><p class="eyebrow">وذلك بمشيئة الله تعالى</p><div class="rule"></div><p class="detail">يوم الجمعة</p><p class="date">١١ / ١٢ / ٢٠٢٦</p><p class="detail">من الساعة الرابعة عصراً<br>وحتى التاسعة ليلاً</p><div class="rule"></div><p class="detail">يسرّنا حضوركم ومشاركتكم فرحتنا</p></div></section>
+    <section class="page page4"><div class="panel"><div class="flower"><i class="fa-solid fa-location-dot"></i></div><p class="eyebrow">ننتظركم بكل محبة</p><h2 class="venue">قاعة حور</h2><p class="small">قرب ثانوية الفردوس للبنات</p><a class="map" href="https://maps.google.com/?q=33.294598,44.290226" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> موقع القاعة</a><div class="rule"></div><p class="detail">منعاً للإحراج، يُمنع اصطحاب الأطفال والتصوير</p></div></section>
+    <section class="page page5"><div class="panel"><div class="flower">❀</div><p class="closing">بكل مشاعر الفرح والامتنان،<br>يسعدنا أن نشارككم مناسبةً تحمل لنا الكثير من السعادة، وتمثّل بداية فصل جديد من حكاية العمر 🌻💛</p><div class="rule"></div><p class="closing">يسعدنا حضوركم ومشاركتكم فرحتنا</p><p class="hint">حضوركم يزيد أفراحنا بهجةً وسروراً</p></div></section>
   </main>
-  <a class="music" href="https://open.anghami.com/gns22UZ7C8b" target="_blank" rel="noopener">♫ افتح الأغنية</a>
+  <button class="music" id="musicButton" aria-label="إيقاف الموسيقى" title="إيقاف أو تشغيل الموسيقى"><i class="fa-solid fa-music"></i></button>
+  <script>
+    // نغمة خلفية أصلية وهادئة تُنشأ داخل الصفحة، وتبدأ بعد ضغطة فتح الدعوة.
+    let audioContext=null, musicTimer=null, musicOn=false, noteIndex=0;
+    const notes=[261.63,329.63,392.00,523.25,392.00,329.63,293.66,349.23,440.00,523.25,440.00,349.23];
+    function playNote(){if(!audioContext||!musicOn)return;const now=audioContext.currentTime;const osc=audioContext.createOscillator();const gain=audioContext.createGain();const freq=notes[noteIndex++%notes.length];osc.type='sine';osc.frequency.setValueAtTime(freq,now);gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(.035,now+.12);gain.gain.exponentialRampToValueAtTime(.001,now+1.65);osc.connect(gain);gain.connect(audioContext.destination);osc.start(now);osc.stop(now+1.7);}
+    async function startMusic(){try{audioContext=audioContext||new(window.AudioContext||window.webkitAudioContext)();await audioContext.resume();if(!musicOn){musicOn=true;playNote();musicTimer=setInterval(playNote,850);document.getElementById('musicButton').innerHTML='<i class="fa-solid fa-volume-high"></i>';}}catch(e){console.log('Audio unavailable',e)}}
+    function stopMusic(){musicOn=false;if(musicTimer){clearInterval(musicTimer);musicTimer=null}document.getElementById('musicButton').innerHTML='<i class="fa-solid fa-volume-xmark"></i>'}
+    function open(){document.getElementById('cover').classList.add('open');startMusic()}
+    document.getElementById('openInvite').addEventListener('click',open);document.getElementById('cover').addEventListener('click',e=>{if(e.target.id==='cover')open()});document.getElementById('cover').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});document.getElementById('musicButton').addEventListener('click',()=>musicOn?stopMusic():startMusic());
+  </script>
 </body>
 </html>
