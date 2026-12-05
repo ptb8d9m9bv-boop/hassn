@@ -7,25 +7,32 @@
   <title>دعوة زفاف حسن ومينا</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
-    :root{--ink:#46382c;--gold:#a77b43;--gold-light:#d4bd91;--paper:#fbf8f1;--sage:#667363}
+    :root{--ink:#46382c;--gold:#a77b43;--gold-light:#d4bd91;--sage:#667363}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#fffdf9 0%,#f4ecdf 68%,#e8ddcb 100%);color:var(--ink);font-family:Cairo,sans-serif;display:grid;place-items:center;padding:26px 14px;overflow-x:hidden}
     .card{width:min(100%,560px);position:relative;text-align:center;padding:48px 34px 34px;background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(250,246,236,.96));border:1px solid var(--gold-light);box-shadow:0 24px 70px #64503926,inset 0 0 0 8px #fff9,inset 0 0 0 9px #c5aa7a;border-radius:4px;overflow:hidden}
     .card:before,.card:after{content:'❧';position:absolute;color:#a6a98755;font-size:110px;line-height:1;font-family:serif}.card:before{top:-12px;right:-12px;transform:rotate(-30deg)}.card:after{bottom:-28px;left:-10px;transform:rotate(150deg)}
     .ornament{color:var(--gold);font-size:20px;letter-spacing:9px;margin:0 0 16px}.eyebrow{font-size:14px;color:#756653;margin:0 0 8px}.host{font-family:Amiri,serif;font-size:23px;line-height:1.75;margin:0 auto 15px}.host span{display:block;font-size:19px;color:#76634d}.intro{font-family:Amiri,serif;font-size:22px;margin:14px 0 2px;color:#75634d}.names{font-family:Amiri,serif;font-size:56px;line-height:1.3;color:#8f693c;margin:0}.names .and{font-size:24px;color:#a79a80;display:inline-block;margin:0 10px;vertical-align:middle}.sub{color:#7c705f;font-size:14px;margin:3px 0 18px}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:21px auto 18px;max-width:440px}.gallery img{width:100%;height:102px;object-fit:cover;border:1px solid #c8ae7e;padding:3px;background:#fffaf0;box-shadow:0 5px 14px #59462a20;border-radius:2px}.gallery img:nth-child(even){transform:translateY(8px)}
     .divider{display:flex;align-items:center;gap:14px;max-width:330px;margin:20px auto;color:var(--gold)}.divider:before,.divider:after{content:'';height:1px;flex:1;background:var(--gold-light)}
     .date{font-family:Amiri,serif;font-size:28px;color:#514536;margin:8px 0 3px}.day{color:var(--sage);font-weight:600;margin:0 0 14px}.details{font-size:15px;line-height:2;color:#65594a}.venue{font-family:Amiri,serif;font-size:24px;color:#8f693c;margin:0}.venue-note{font-size:14px;color:#756a5b;margin:0 0 20px}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0 22px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 19px;text-decoration:none;color:#fff;background:#88714f;border:1px solid #a48a62;border-radius:30px;font:600 14px Cairo,sans-serif;cursor:pointer}.btn.secondary{background:transparent;color:#705b3d}.note{display:inline-block;background:#f3ede1;border:1px solid #dfcfb1;padding:11px 18px;margin:4px auto 15px;font-size:14px;color:#6b5945}.closing{font-family:Amiri,serif;font-size:20px;color:#73634e;margin:13px 0 0}.music{position:fixed;bottom:15px;left:15px;z-index:5;border:1px solid #c7b38f;background:#fffaf0;color:#68543a;padding:10px 15px;border-radius:28px;font:600 13px Cairo,sans-serif;box-shadow:0 5px 20px #0002;cursor:pointer}
-    @media(max-width:430px){.card{padding:40px 23px 30px}.host{font-size:21px}.names{font-size:47px}.date{font-size:25px}.music{bottom:10px;left:10px}}
+    @media(max-width:430px){.card{padding:40px 23px 30px}.host{font-size:21px}.names{font-size:47px}.date{font-size:25px}.music{bottom:10px;left:10px}.gallery{gap:6px}.gallery img{height:78px;padding:2px}}
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="ornament">✦ ❧ ✦</div>
+    <div class="ornament" aria-hidden="true">✦ ❧ ✦</div>
     <p class="eyebrow">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</p>
     <p class="host">يتشرف السيد<br>عامر محمد مزهر الخفاجي<br><span>بدعوتكم لحضور حفل زفاف</span></p>
     <p class="intro">على بركة الله</p>
     <h1 class="names">حسن <span class="and">و</span> مينا</h1>
     <p class="sub">وبحضوركم تكتمل فرحتنا</p>
-    <div class="divider">❦</div>
+    <div class="gallery" aria-label="زخارف وصور بطابع كلاسيكي">
+      <img src="https://i.pinimg.com/736x/59/bc/dc/59bcdc051d46d106fcbda8f3a4fd479d.jpg" alt="تفاصيل زهور ناعمة" loading="lazy">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjaGPJA1vRzaiAdk9TPP-Q93gE2wEcIurPG0xMmded4Q&s=10" alt="زخرفة كلاسيكية" loading="lazy">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBT0PNqCeqGugupij7FJZb2eKfO15oIF7CWOzxwu5MXQ&s=10" alt="تفاصيل أنيقة للمناسبة" loading="lazy">
+      <img src="https://i.pinimg.com/564x/e2/b3/0b/e2b30b54a72464fc4039e5bda170f63a.jpg" alt="لمسات زهرية كلاسيكية" loading="lazy">
+    </div>
+    <div class="divider" aria-hidden="true">❦</div>
     <p class="date">الجمعة · ١١ / ١٢ / ٢٠٢٦</p>
     <p class="day">من الساعة الرابعة عصراً وحتى التاسعة ليلاً</p>
     <p class="details">يسرّنا مشاركتكم أجمل لحظات الفرح</p>
@@ -37,7 +44,7 @@
     </div>
     <div class="note">منعاً للإحراج، يُمنع اصطحاب الأطفال والتصوير</div>
     <p class="closing">حضوركم يزيد أفراحنا بهجةً وسروراً</p>
-    <div class="ornament" style="margin:20px 0 0">✦ ❧ ✦</div>
+    <div class="ornament" aria-hidden="true" style="margin:20px 0 0">✦ ❧ ✦</div>
   </main>
   <button class="music" id="musicButton" type="button">♫ اضغط لتشغيل الأغنية</button>
   <div id="player"></div>
